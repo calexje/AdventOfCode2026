@@ -20,7 +20,7 @@ debug "Day #{DAY}, challenge #{CHALLENGE}: #{lines.length} lines read"
 
 answer = nil
 
-# --- Your puzzle code goes here ---
+# --- puzzle code ---
 
 answer = lines.tally.min_by(3){|key, value| value}.reduce(1){|product, pair| product * pair[0].to_i}
 puts "The answer is: #{answer}"

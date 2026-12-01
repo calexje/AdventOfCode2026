@@ -20,6 +20,6 @@ debug "Day #{DAY}, challenge #{CHALLENGE}: #{lines.length} lines read"
 
 answer = nil
 
-# --- Your puzzle code goes here ---
+# --- puzzle code ---
 
 puts "The answer is: #{answer}"

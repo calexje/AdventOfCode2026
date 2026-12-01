@@ -20,7 +20,7 @@ debug "Day #{DAY}, challenge #{CHALLENGE}: #{lines.length} lines read"
 
 answer = nil
 
-# --- Your puzzle code goes here ---
+# --- puzzle code ---
 counts = Hash.new(0)
 lines.each {|line| counts[line] += 1}
 sorted = counts.sort_by {|_key, value| value}
