@@ -55,5 +55,4 @@ arraymap.each_with_index do |row, r|
     break
   end
 end
-end
 puts "The answer is: #{answer}"
